@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
     register:   "https://forms.gle/5oSqZTBDqWiDqh5w7",   // Registration form (e.g. a Google Form)
     github:     "",   // Official GitHub repository: data, baselines, scorer
     codabench:  "",   // Codabench competition page
-    slack:      "",   // Slack workspace invite link
+    slack:      "https://join.slack.com/t/tariqasharedtask/shared_invite/zt-4fynqtlv7-NOL1M3opQcX0~GF6jM9_pw",   // Slack workspace invite link
     mailing:    "",   // Mailing list / Google Group
     openreview: "",   // OpenReview venue for system-description papers
     sample:     "data/sample_train.csv",        // Public sample of the data format

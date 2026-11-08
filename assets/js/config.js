@@ -10,7 +10,7 @@ window.SITE_CONFIG = {
   taskName: "TariQA",
 
   links: {
-    register:   "",   // Registration form (e.g. a Google Form)
+    register:   "https://forms.gle/5oSqZTBDqWiDqh5w7",   // Registration form (e.g. a Google Form)
     github:     "",   // Official GitHub repository: data, baselines, scorer
     codabench:  "",   // Codabench competition page
     slack:      "",   // Slack workspace invite link

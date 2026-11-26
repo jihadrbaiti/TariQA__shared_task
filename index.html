@@ -507,7 +507,7 @@
     <!-- stats as road signs -->
     <div class="stats reveal" aria-label="Dataset statistics">
       <div class="stat">
-        <div class="figure sign-oct"><span>TBA</span></div>
+        <div class="figure sign-oct"><span>4,234</span></div>
         <div class="label">MSA and Darija multiple-choice questions</div>
       </div>
       <div class="stat">
@@ -515,15 +515,15 @@
         <div class="label">answer options per question</div>
       </div>
       <div class="stat">
-        <div class="figure sign-square"><span class="stack"><span>MSA</span><span>Darija</span></span></div>
-        <div class="label">language varieties</div>
+        <div class="figure sign-square"><span>18%</span></div>
+        <div class="label">of the dataset is written in Moroccan Darija</div>
       </div>
       <div class="stat">
         <div class="figure sign-diamond"><span>TBA</span></div>
         <div class="label">questions citing an article of the Moroccan Highway Code</div>
       </div>
       <div class="stat">
-        <div class="figure sign-tri"><span> -- %</span></div>
+        <div class="figure sign-tri"><span>54.37%</span></div>
         <div class="label">baseline accuracy</div>
       </div>
     </div>
@@ -557,9 +557,9 @@
         <table class="tbl mt-1">
           <thead><tr><th>Split</th><th>Size</th><th>Labels</th><th>Release</th></tr></thead>
           <tbody>
-            <tr><td>Train</td><td><span class="tba">TBA</span> (about 70%)</td><td>public</td><td>with the training data</td></tr>
-            <tr><td>Development</td><td><span class="tba">TBA</span> (about 10%)</td><td>public</td><td>with the training data</td></tr>
-            <tr><td>Test</td><td><span class="tba">TBA</span> (about 20%)</td><td>withheld</td><td>evaluation phase</td></tr>
+            <tr><td>Train</td><td>2,540 (60%)</td><td>public</td><td>with the training data</td></tr>
+            <tr><td>Validation</td><td>424 (10%)</td><td>public</td><td>with the training data</td></tr>
+            <tr><td>Test</td><td>1,270 (30%)</td><td>withheld</td><td>evaluation phase</td></tr>
           </tbody>
         </table>
         <p class="small muted mt-1">Near-duplicate questions are grouped before splitting so that no test question has a paraphrase in the training data. Licence: <span class="tba">TBA</span>. A 15-question <a data-link="sample">sample file</a> shows the exact format.</p>
@@ -664,6 +664,7 @@
           <tbody>
             <tr><td>Random choice</td><td>33.3%</td></tr>
             <tr><td>Majority class (always B)</td><td>34.3%</td></tr>
+            <tr><td>Baseline</td><td><strong>54.37%</strong></td></tr>
             <tr><td>Zero-shot open-weight LLM (organizers' baseline)</td><td><span class="tba">TBA</span></td></tr>
             <tr><td>Fine-tuned encoder (organizers' baseline)</td><td><span class="tba">TBA</span></td></tr>
           </tbody>

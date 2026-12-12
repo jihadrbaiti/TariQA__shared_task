@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="80" viewBox="0 0 420 80" role="img" aria-labelledby="title desc">
+  <title id="title">TariQA logo</title>
+  <desc id="desc">A traffic light followed by the TariQA name and Arabic road word.</desc>
+  <rect width="420" height="80" fill="#ffffff"/>
+
+  <g transform="translate(4 4)">
+    <rect x="0" y="0" width="22" height="68" rx="5" fill="#1b1d22" stroke="#101114" stroke-width="1"/>
+    <rect x="4" y="4" width="14" height="19" rx="7" fill="#ff3b30" stroke="#ffb1aa" stroke-width="1"/>
+    <rect x="4" y="25" width="14" height="19" rx="7" fill="#ffc247" stroke="#ffe5a1" stroke-width="1"/>
+    <rect x="4" y="46" width="14" height="18" rx="7" fill="#34e36b" stroke="#b5f6ca" stroke-width="1"/>
+  </g>
+
+  <text x="34" y="55"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="38"
+        fill="#2b1f18">TariQA</text>
+
+  <text x="165" y="55"
+        font-family="Amiri, 'Traditional Arabic', 'Times New Roman', serif"
+        font-size="32"
+        fill="#bd5a2c">ﻃﺮﻴﻖ</text>
+</svg>

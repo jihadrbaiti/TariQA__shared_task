@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TariQA 2027 · Moroccan Traffic Law QA Shared Task</title>
-<meta name="description" content="TariQA: a shared task on multiple-choice question answering over Moroccan traffic law and the Highway Code in Modern Standard Arabic and Moroccan Darija, hosted at the AbjadNLP 2027 Workshop.">
-<meta property="og:title" content="TariQA 2027 · Moroccan Traffic Law QA Shared Task">
-<meta property="og:description" content="Can your system pass the Moroccan driving-theory test, and the law exam behind it? Register for the TariQA shared task at AbjadNLP 2027.">
+<title>TariQA 2027 · Arabic Traffic Law QA Shared Task</title>
+<meta name="description" content="TariQA: a shared task on multiple-choice question answering over traffic law in Morocco and Saudi Arabia, hosted at the AbjadNLP 2027 Workshop.">
+<meta property="og:title" content="TariQA 2027 · Arabic Traffic Law QA Shared Task">
+<meta property="og:description" content="Can your system pass the Moroccan and Saudi Arabian driving-theory tests? Register for the two-subtask TariQA shared task at AbjadNLP 2027.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -203,12 +203,12 @@
       </span>
       <h1>
         <span class="h1-name">TariQA <span class="ar" lang="ar">طريق</span></span>
-        <span class="h1-sub">Moroccan Traffic Law Question Answering</span>
+        <span class="h1-sub">Arabic Traffic Law Question Answering</span>
       </h1>
       <p class="lead">
-        A shared task on multiple-choice question answering over the Moroccan Highway Code,
-        with questions in Modern Standard Arabic and Moroccan Darija.
-        Can your system pass the Moroccan driving-theory test, and the law exam behind it?
+        A two-subtask shared task on multiple-choice question answering over Moroccan and Saudi Arabian traffic law,
+        with questions in Arabic varieties such as Modern Standard Arabic and Moroccan Darija.
+        Can your system pass both countries' driving-theory tests and the laws behind them?
       </p>
       <div class="hero-ctas">
         <a class="btn btn-primary" data-link="register"><svg aria-hidden="true"><use href="#sign-mandatory"/></svg> Register your team</a>
@@ -403,16 +403,17 @@
       <div class="prose reveal">
         <p>
           <strong>TariQA</strong> (<span class="ar" lang="ar">طريق</span>, <em>tariq</em>: road) is a shared task on
-          answering questions about Moroccan traffic law, organized as part of the
+          answering questions about traffic law in Morocco and Saudi Arabia, organized as part of the
           <a data-link="workshop">AbjadNLP 2027 Workshop</a> on natural language processing for languages that use
           the Arabic script. Given a question about driving rules, road signs, right of way, penalties, licence
-          points, vehicle documents or the Moroccan Highway Code (<em>Code de la Route</em>), a system must choose
+          points, vehicle documents or the applicable national highway code, a system must choose
           the single correct answer among three candidates.
         </p>
         <p>
-          Questions are written the way Moroccans actually ask them: in Modern Standard Arabic and
-          Moroccan Darija (often with French loanwords such as <em>embrayage</em> or <em>compteur</em>).
-          The task combines dialectal understanding, precise country-specific legal knowledge, and
+          Questions are written in Modern Standard Arabic and relevant local varieties. The Morocco subtask
+          includes Moroccan Darija (often with French loanwords such as <em>embrayage</em> or <em>compteur</em>),
+          while the Saudi Arabia subtask covers its applicable Arabic variety.
+          The task includes two country-specific subtasks and combines dialectal understanding, precise legal knowledge, and
           robustness to distractors that are deliberately close to the correct answer.
         </p>
         <p>
@@ -424,8 +425,9 @@
         <h3><svg class="card-icon" aria-hidden="true"><use href="#sign-priority"/></svg> At a glance</h3>
         <ul class="checklist">
           <li><strong>Task</strong>: three-option multiple-choice question answering (output A, B or C).</li>
-          <li><strong>Domain</strong>: Moroccan Highway Code and driving-school theory.</li>
-          <li><strong>Languages</strong>: Modern Standard Arabic and Moroccan Darija, in one shared test set.</li>
+          <li><strong>Subtasks</strong>: Morocco and Saudi Arabia.</li>
+          <li><strong>Domain</strong>: Country-specific Highway Codes and driving-school theory.</li>
+          <li><strong>Languages</strong>: Modern Standard Arabic and relevant Arabic varieties, including Moroccan Darija.</li>
           <li><strong>Metrics</strong>: accuracy (primary), F1 score (secondary), per-variety breakdown.</li>
           <li><strong>Submission</strong>: predictions on Codabench, papers on OpenReview.</li>
         </ul>
@@ -490,13 +492,16 @@
 
     <div class="prose mt-2 reveal">
       <p>
-        The TariQA dataset contains multiple-choice questions about Moroccan traffic law.
-        Each question comes with three candidate answers (A, B, C) and exactly one gold label. Questions are
-        drawn from two complementary sources:
+        The TariQA dataset contains two subtasks with multiple-choice questions about real-world country-specific traffic law:
+        one for Morocco and one for Saudi Arabia. The Saudi Arabia subtask contains 1,400 questions.
+        It covers not only the Highway Code, but also practical traffic rules and <strong>fines, penalties, licence-point deductions,
+        enforcement procedures and numerical thresholds</strong>. Each question comes with three candidate answers (A, B, C) and exactly one gold label.
+        Questions are drawn from three complementary sources:
       </p>
       <ul>
         <li><strong>Driving knowledge.</strong> Questions of the kind used in driving-school theory tests: road signs, right of way, overtaking, lights, speed, safe behaviour, vehicle documents and insurance.</li>
-        <li><strong>The legal code.</strong> Questions grounded in specific articles of the Moroccan Highway Code and its implementing texts: classes of violations, fines, point deductions, prison terms, deadlines and administrative procedures. Article citations will be reported with the data release.</li>
+        <li><strong>The legal code.</strong> Questions grounded in the Moroccan and Saudi Arabian highway codes and their implementing texts: classes of violations, fines, point deductions, prison terms, deadlines and administrative procedures. Article citations will be reported with the data release.</li>
+        <li><strong>Real-world law and fines.</strong> Questions based on practical legal requirements, traffic offences, fines, penalty ranges, licence consequences and administrative sanctions that apply in each country.</li>
       </ul>
       <p>
         Distractors are plausible and lexically close to the correct option (same structure, different number,
@@ -508,11 +513,11 @@
     <div class="stats reveal" aria-label="Dataset statistics">
       <div class="stat">
         <div class="figure sign-oct"><span>4,234</span></div>
-        <div class="label">MSA and Darija multiple-choice questions</div>
+        <div class="label">Moroccan subtask questions</div>
       </div>
       <div class="stat">
-        <div class="figure sign-circle"><span>3</span></div>
-        <div class="label">answer options per question</div>
+        <div class="figure sign-circle"><span>1,400</span></div>
+        <div class="label">Saudi Arabia subtask questions</div>
       </div>
       <div class="stat">
         <div class="figure sign-square"><span>18%</span></div>
@@ -617,6 +622,32 @@
     </div>
     <div class="frieze reveal"></div>
 
+    <div class="subtasks reveal">
+      <h3>Subtasks</h3>
+      <div class="grid grid-2 mt-2">
+        <article class="subtask-card subtask-morocco">
+          <div class="subtask-icon" aria-hidden="true">
+            <svg><use href="#sign-noentry"/></svg>
+          </div>
+          <div class="subtask-copy">
+            <span class="subtask-label">Subtask 1</span>
+            <h4>Morocco Traffic Law</h4>
+            <p>Multiple-choice questions based on Moroccan traffic law, the Moroccan Highway Code, fines, penalties, road signs and driving knowledge in Modern Standard Arabic and Moroccan Darija.</p>
+          </div>
+        </article>
+        <article class="subtask-card subtask-saudi">
+          <div class="subtask-icon" aria-hidden="true">
+            <svg><use href="#sign-mandatory"/></svg>
+          </div>
+          <div class="subtask-copy">
+            <span class="subtask-label">Subtask 2</span>
+            <h4>Saudi Arabia Traffic Law</h4>
+            <p>Multiple-choice questions based on Saudi Arabian traffic law, legal requirements, fines, penalties and real-world enforcement rules. The Saudi Arabia subtask contains 1,400 questions.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
     <div class="grid grid-2 mt-2">
       <div class="card io-card reveal">
         <h3>Input and output</h3>
@@ -639,7 +670,7 @@
         <ul class="checklist">
           <li>Any permitted architecture or prompting strategy is allowed.</li>
           <li>The test set must not be used for training, tuning or model selection, and must not be annotated by hand.</li>
-          <li>All teams enter the same single track.</li>
+          <li>Teams submit to two country-specific subtasks: Morocco and Saudi Arabia.</li>
           <li>Every resource used (models, corpora, tools, APIs) is reported in the system description paper.</li>
           <li>Up to three official test runs per team. The last valid run is the official one.</li>
         </ul>
@@ -878,7 +909,7 @@ TQA-00003,B</code></pre>
           <span>TariQA</span>
           <span class="brand-ar" aria-hidden="true">طريق</span>
         </div>
-        <p>Moroccan Traffic Law Question Answering Shared Task, part of the AbjadNLP 2027 Workshop on NLP for Languages Using Arabic Script.</p>
+        <p>Arabic Traffic Law Question Answering Shared Task, with Morocco and Saudi Arabia subtasks, part of the AbjadNLP 2027 Workshop on NLP for Languages Using Arabic Script.</p>
       </div>
       <div>
         <h4>Task</h4>

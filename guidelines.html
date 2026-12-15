@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Participation Guidelines · TariQA 2027</title>
-<meta name="description" content="How to participate in TariQA, the traffic law question answering shared task for Morocco and Saudi Arabia at AbjadNLP 2027: registration, data, subtasks, submission format, phases and FAQ.">
+<meta name="description" content="How to participate in TariQA, the traffic-law question answering shared task for Morocco and Saudi Arabia at AbjadNLP 2027 (COLING 2027): registration, data, submission format, phases and FAQ.">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -132,7 +132,7 @@
       <a href="#registration">Registration</a>
       <a href="#teams">Teams</a>
       <a href="#data-terms">Data and terms of use</a>
-      <a href="#tracks">Subtasks and allowed resources</a>
+      <a href="#tracks">Allowed resources</a>
       <a href="#phases">Phases and runs</a>
       <a href="#format">Submission format</a>
       <a href="#ranking">Leaderboard and ranking</a>
@@ -143,32 +143,32 @@
 
     <h2 id="registration"><svg class="h-icon" aria-hidden="true"><use href="#sign-info"/></svg> 1. Registration</h2>
     <ul>
-      <li>Register your team through the <a data-link="register">registration form</a>. One registration per team, listing the team name, all members, affiliations and a contact e-mail.</li>
-      <li>Registration stays open until the test submissions close. Registering early means you receive the data-release announcement and any schedule changes.</li>
-      <li>Registration is also required to create your Codabench account for the competition.</li>
+      <li>Register your team through the <a data-link="register">registration form</a> before the <strong>registration deadline, January 24, 2027</strong>. One registration per team, listing the team name, all members, affiliations and a contact e-mail.</li>
+      <li>The data is sent by e-mail to registered teams only. Registering early means you receive the data as soon as it is released, and any schedule changes.</li>
+      <li>Each team uses <strong>one Codabench account</strong> for the <a data-link="codabench">Codabench competition</a>. Creating several accounts to get more submissions is not allowed.</li>
     </ul>
 
     <h2 id="teams"><svg class="h-icon" aria-hidden="true"><use href="#sign-roundabout"/></svg> 2. Teams</h2>
     <ul>
-      <li>Anyone can participate, individually or as a team: students, academics, industry and independent researchers.</li>
+      <li>Anyone can participate, individually or as a team: students, academics, industry and independent researchers. Each person can be a member of only one team.</li>
       <li>Team names appear on the public leaderboard and in the overview paper. Please keep them appropriate.</li>
       <li>Organizers and their close collaborators may submit runs for reference, but these are marked as such and excluded from the official ranking.</li>
     </ul>
 
     <h2 id="data-terms"><svg class="h-icon" aria-hidden="true"><use href="#sign-parking"/></svg> 3. Data and terms of use</h2>
     <ul>
-      <li>The training and development sets (with labels) and the test set (without labels) are released from the official <a data-link="github">GitHub repository</a> on the dates of the <a href="index.html#timeline">timeline</a>.</li>
-      <li>Data licence: <span class="tba">TBA</span>. By downloading the data you agree to use it for research purposes within the terms of that licence and to cite the task overview paper in any publication that uses it.</li>
-      <li>Requesting the data commits your team to submit at least one official run. Teams that download the data and silently withdraw may be excluded from future editions.</li>
-      <li>The test set must not be annotated manually, used for training or model selection, or redistributed with labels. Gold labels for the test set are released after the evaluation phase.</li>
+      <li>The training and development sets (with labels) and the test set (without labels) are sent by e-mail to registered teams on the dates of the <a href="index.html#timeline">timeline</a>.</li>
+      <li>The data is provided for research purposes only. It may not be redistributed or used for commercial purposes without the organizers' permission. Any publication that uses it must cite the task overview paper.</li>
+      <li>Receiving the data commits your team to submit predictions on the test set and a system description paper. Teams that receive the data but do neither may be affected in future shared tasks. If you can no longer take part, tell the organizers as early as possible.</li>
+      <li>The dev and test questions must not be labelled by hand or used to generate data, and the test set must not be used for training or model selection.</li>
     </ul>
 
-    <h2 id="tracks"><svg class="h-icon" aria-hidden="true"><use href="#sign-mandatory"/></svg> 4. Subtasks and allowed resources</h2>
+    <h2 id="tracks"><svg class="h-icon" aria-hidden="true"><use href="#sign-mandatory"/></svg> 4. Allowed resources</h2>
     <table class="tbl">
-      <thead><tr><th></th><th>Morocco and Saudi Arabia · Open subtasks</th></tr></thead>
+      <thead><tr><th></th><th>Morocco and Saudi Arabia</th></tr></thead>
       <tbody>
         <tr><td>Open-source or open-weight pre-trained models</td><td>Allowed</td></tr>
-        <tr><td>Proprietary models or APIs</td><td>Not allowed</td></tr>
+        <tr><td>Closed (proprietary) models or APIs</td><td>Allowed, must be documented</td></tr>
         <tr><td>Fine-tuning on the official training data</td><td>Allowed</td></tr>
         <tr><td>Additional training data (synthetic or collected)</td><td>Allowed, must be documented</td></tr>
         <tr><td>Retrieval over external documents at inference time (legal texts, decrees, web)</td><td>Allowed</td></tr>
@@ -183,8 +183,8 @@
     <table class="tbl">
       <thead><tr><th>Phase</th><th>Data</th><th>Runs</th><th>Leaderboard</th></tr></thead>
       <tbody>
-        <tr><td><strong>Development</strong></td><td>Development set (labels public)</td><td>Unlimited</td><td>Public, for sanity checks</td></tr>
-        <tr><td><strong>Evaluation</strong></td><td>Test set (labels withheld)</td><td>Up to 3 per team</td><td>Hidden until results are announced</td></tr>
+        <tr><td><strong>Development</strong><br><span class="small muted">Dec 22, 2026 – Jan 24, 2027</span></td><td>Dev set (labels public)</td><td>Unlimited</td><td>Public, for sanity checks</td></tr>
+        <tr><td><strong>Test</strong><br><span class="small muted">Jan 25 – Jan 29, 2027</span></td><td>Test set (labels withheld)</td><td>Up to 3 per team</td><td>Hidden until results are announced</td></tr>
         <tr><td><strong>Post-evaluation</strong></td><td>Test set</td><td>Unlimited</td><td>Public, marked as unofficial</td></tr>
       </tbody>
     </table>
@@ -195,21 +195,21 @@
     </ul>
 
     <h2 id="format"><svg class="h-icon" aria-hidden="true"><use href="#sign-priority"/></svg> 6. Submission format</h2>
-    <p>Upload a zip archive to Codabench. The archive must contain a single file named <code>predictions.csv</code> at its root, encoded in UTF-8, with a header row and one line per test question:</p>
+    <p>Upload a zip archive named after your team (<code>TeamName_submission.zip</code>) to the <a data-link="codabench">Codabench competition</a>. The archive must contain a single file named <code>predictions.csv</code> at its root, encoded in UTF-8, with a header row and one line per question of the dev or test set:</p>
 <pre><code>id,answer
-TQA-00001,A
-TQA-00002,C
-TQA-00003,B</code></pre>
+test_0001,A
+test_0002,C
+test_0003,B</code></pre>
     <ul>
-      <li><code>id</code> is the question identifier from the test file; every test id must appear exactly once.</li>
+      <li><code>id</code> is the question identifier from the data file; predictions are matched by <code>id</code>, so row order does not matter. If an <code>id</code> appears more than once, only the first row is used.</li>
       <li><code>answer</code> is exactly one of <code>A</code>, <code>B</code> or <code>C</code>. Missing, empty or invalid values are scored as wrong.</li>
-      <li>Validate the file locally with the script in the repository before uploading.</li>
+      <li>The <a data-link="github">official baseline</a> writes a valid file, and its scoring script checks your predictions locally on the dev set.</li>
     </ul>
 
     <h2 id="ranking"><svg class="h-icon" aria-hidden="true"><use href="#sign-stop"/></svg> 7. Leaderboard and ranking</h2>
     <ul>
-      <li>Systems are ranked by <strong>accuracy</strong> on the test set for each subtask: Morocco and Saudi Arabia (1,400 questions). Ties are broken by F1 score over the three labels.</li>
-      <li>Accuracy is reported separately for the Morocco and Saudi Arabia subtasks, along with per-variety and question-type breakdowns where applicable.</li>
+      <li>Systems are ranked by <strong>accuracy</strong> on the full test set (1,408 questions from both countries). Ties are broken by macro-F1 over the three labels.</li>
+      <li>The data has <code>language</code> and <code>country</code> columns, so teams can report results by country and by language (MSA or Darija) in their papers.</li>
       <li>Results are announced on the timeline date and summarised in the task overview paper, which also includes a short description of every system that submitted a paper.</li>
     </ul>
 
@@ -221,17 +221,17 @@ TQA-00003,B</code></pre>
 
     <h2 id="faq"><svg class="h-icon" aria-hidden="true"><use href="#sign-info"/></svg> 9. Frequently asked questions</h2>
     <details class="faq"><summary>Do I need to register before downloading the data?</summary><p>Yes. Registration takes two minutes. It lets us keep teams informed and keep the leaderboard tidy.</p></details>
-    <details class="faq"><summary>Can I use a proprietary model or API?</summary><p>No. Only open-source or open-weight models may be used. Document the model and version in your paper.</p></details>
-    <details class="faq"><summary>May I translate the questions or generate extra training data?</summary><p>Yes. Translation, paraphrasing and synthetic data generation are allowed and must be described in the paper. Generating data from the test questions is not allowed.</p></details>
-    <details class="faq"><summary>Is the test set labelled by language variety?</summary><p>The test file contains only the question and its options. Variety labels are released after the evaluation phase, together with the gold answers, so that teams can analyse their results.</p></details>
-    <details class="faq"><summary>How many official runs do I get?</summary><p>Up to three per team during the evaluation phase. Development-phase runs are unlimited.</p></details>
+    <details class="faq"><summary>Can I use a proprietary model or API?</summary><p>Yes. Open-source and closed models are both allowed. Document the model and version in your paper.</p></details>
+    <details class="faq"><summary>May I translate the questions or generate extra training data?</summary><p>Yes. Translation, paraphrasing and synthetic data generation are allowed and must be described in the paper. Generating data from the dev or test questions is not allowed.</p></details>
+    <details class="faq"><summary>Is the test set labelled by language variety?</summary><p>Yes. Every file, the test set included, has a <code>language</code> column (Arabic or Darija) and a <code>country</code> column (Morocco or Saudi Arabia). Only the <code>answer</code> column is withheld in the test set.</p></details>
+    <details class="faq"><summary>How many official runs do I get?</summary><p>Up to three per team during the test phase; the last valid one is ranked. Development-phase runs are unlimited.</p></details>
     <details class="faq"><summary>Do I need an OpenReview account?</summary><p>Yes, every author needs one to submit and to review. System and overview papers are not anonymous, and teams may post their papers on arXiv.</p></details>
     <details class="faq"><summary>Should I release my code?</summary><p>It is strongly encouraged. Add the URL to your paper; replicability is one of the review criteria.</p></details>
     <details class="faq"><summary>Are there ethical considerations I should discuss?</summary><p>Yes. Describe potential misuse and limitations of your system, in particular the risk of giving wrong legal advice to drivers, in a short paragraph of the paper.</p></details>
 
     <h2 id="contact"><svg class="h-icon" aria-hidden="true"><use href="#sign-signals"/></svg> 10. Contact</h2>
     <ul>
-      <li>Task questions: the <a data-link="mailing">mailing list</a> or <a data-email></a>.</li>
+      <li>Task questions: the Codabench forum, the <a data-link="slack">Slack workspace</a> or <a data-email></a>.</li>
       <li>Workshop logistics: the <a data-link="workshop">AbjadNLP Workshop</a> organizers.</li>
       <li>OpenReview technical problems: OpenReview support.</li>
     </ul>
@@ -255,7 +255,7 @@ TQA-00003,B</code></pre>
   </div>
 </footer>
 
-<script src="assets/js/config.js?v=20261213"></script>
+<script src="assets/js/config.js?v=20261216"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

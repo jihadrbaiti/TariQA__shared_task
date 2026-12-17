@@ -6,6 +6,16 @@
    Plain CSS, no build step. Edit tokens in :root to retheme.
    ========================================================================== */
 
+/* Arabic font, self-hosted so it always matches the logo (SIL OFL 1.1,
+   see assets/fonts/OFL-ElMessiri.txt). Variable font: weights 400-700. */
+@font-face {
+  font-family: "El Messiri";
+  src: url("../fonts/ElMessiri.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* --- Palette ---------------------------------------------------------- */
   --cream: #FBF3E3;
@@ -39,6 +49,7 @@
   --surface: var(--paper);
   --text: var(--ink);
   --text-2: var(--ink-2);
+  --logo-ink: #000;
   --link: var(--cobalt);
   --line: rgba(43, 31, 24, 0.14);
   --shadow: 0 10px 30px rgba(43, 31, 24, 0.10);
@@ -49,7 +60,7 @@
 
   --font-display: "Marcellus", "Georgia", "Times New Roman", serif;
   --font-body: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-arabic: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "Times New Roman", serif;
+  --font-arabic: "El Messiri", "Noto Naskh Arabic", "Traditional Arabic", "Times New Roman", serif;
 
   /* Zellige lattice (thin gold lines): subtle texture for backgrounds */
   --zellige-lines: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23C9A03B' stroke-width='1.2'%3E%3Cpolygon points='22,22 58,22 58,58 22,58'/%3E%3Cpolygon points='40,14.5 65.5,40 40,65.5 14.5,40'/%3E%3Cpolygon points='-18,-18 18,-18 18,18 -18,18'/%3E%3Cpolygon points='0,-25.5 25.5,0 0,25.5 -25.5,0'/%3E%3Cpolygon points='62,-18 98,-18 98,18 62,18'/%3E%3Cpolygon points='80,-25.5 105.5,0 80,25.5 54.5,0'/%3E%3Cpolygon points='-18,62 18,62 18,98 -18,98'/%3E%3Cpolygon points='0,54.5 25.5,80 0,105.5 -25.5,80'/%3E%3Cpolygon points='62,62 98,62 98,98 62,98'/%3E%3Cpolygon points='80,54.5 105.5,80 80,105.5 54.5,80'/%3E%3C/g%3E%3Cg fill='%23C9A03B' opacity='.7'%3E%3Cpolygon points='40,-5 45,0 40,5 35,0'/%3E%3Cpolygon points='75,40 80,35 85,40 80,45'/%3E%3Cpolygon points='40,75 45,80 40,85 35,80'/%3E%3Cpolygon points='-5,40 0,35 5,40 0,45'/%3E%3C/g%3E%3C/svg%3E");
@@ -62,6 +73,7 @@
     --bg-alt: #1F1C2B;
     --surface: #242033;
     --text: #F3EAD9;
+    --logo-ink: #F3EAD9;
     --text-2: #D8CCB8;
     --muted: #B3A694;
     --link: #8FB4F5;
@@ -75,6 +87,7 @@
   --bg-alt: #1F1C2B;
   --surface: #242033;
   --text: #F3EAD9;
+  --logo-ink: #F3EAD9;
   --text-2: #D8CCB8;
   --muted: #B3A694;
   --link: #8FB4F5;
@@ -196,6 +209,8 @@ pre code { background: transparent; padding: 0; color: inherit; font-size: inher
 }
 .brand:hover { color: var(--text); }
 .brand svg { width: 26px; height: 60px; }
+/* header logo (assets/img/tariqa-logo.svg as a sprite symbol; text uses currentColor) */
+.brand svg.brand-logo { width: 94px; height: 60px; color: var(--logo-ink); display: block; }
 .brand .brand-ar { font-family: var(--font-arabic); color: var(--terracotta); font-size: 1.4rem; margin-top: -4px; }
 .nav-links { display: flex; gap: 12px; list-style: none; margin: 0; padding: 0; }
 .nav-links li { margin: 0; }
